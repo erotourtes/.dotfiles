@@ -14,6 +14,9 @@ local function run(ctx)
     bind(k(mod, "return"), cmd(ctx.terminal))
     bind(k(mod, "b"), cmd("pkill -SIGUSR1 waybar"))
     bind(k(mod, "d"), cmd("pkill rofi || rofi -show drun"))
+    bind(k(mod, "CTRL", "d"), cmd('"$HOME/.local/bin/kairos" defer'), {
+        description = "Defer Kairos break by 10 minutes",
+    })
     bind(k(mod, "SHIFT", "w"), hl.dsp.submap("workspaces"), {
         description = "Named workspace actions",
     })
