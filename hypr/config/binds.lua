@@ -161,6 +161,9 @@ local function run(ctx)
         bind(k("escape"), hl.dsp.submap("reset"))
     end)
 
+    bind(k(mod, "z"), cmd("wayscriber --light-toggle"))
+    bind(k(mod, "SHIFT", "z"), cmd("wayscriber --light-draw-toggle"))
+
     bind(k(mod, "SHIFT", "CTRL", "e"), hl.dsp.exit())
     bind(k(mod, "SHIFT", "s"), cmd("systemctl suspend"))
     bind(k(mod, "f"), hl.dsp.window.fullscreen())

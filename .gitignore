@@ -25,6 +25,7 @@
 !wl-kbptr/
 !firefox/
 !nautilus/
+!wayscriber/config.toml
 
 waybar/colors/auto.css
 waybar/colors/color.css
