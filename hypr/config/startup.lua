@@ -13,6 +13,8 @@ local function run(ctx)
     hl.env("XDG_SESSION_TYPE", "wayland")
     hl.env("MOZ_ENABLE_WAYLAND", "1")
 
+    hl.env("LANG", "en_GB.UTF-8")
+
     hl.on("hyprland.start", function()
         -- start hyprland-session.target as a hack
         hl.exec_cmd("systemctl --user import-environment WAYLAND_DISPLAY XDG_RUNTIME_DIR XDG_CURRENT_DESKTOP XDG_SESSION_DESKTOP XDG_SESSION_TYPE HYPRLAND_INSTANCE_SIGNATURE")
